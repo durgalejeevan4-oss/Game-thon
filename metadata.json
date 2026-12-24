@@ -1,0 +1,6 @@
+{
+  "name": "North Pole Dash",
+  "description": "A cozy Christmas rooftop gift-delivery arcade game. Fly Santa's sleigh over a snowy village, dodge winter hazards, build festive combos, and drop gifts down glowing chimneys.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
